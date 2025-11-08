@@ -1,0 +1,197 @@
+body {
+    background-color: black;
+
+}
+
+h1 {
+    color: #eeff66;
+    font-weight: 800;
+    text-shadow: 0 0 10px rgba(227, 251, 167, 0.6);
+    letter-spacing: 1px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR E HERO*/
+
+.navbar-brand {
+    color: #eeff66;
+}
+
+.custom-navbar {
+    backdrop-filter: blur(10px);
+    background-color: rgba(0, 0, 0, 0.6);
+    border-bottom: 1px solid rgba(227, 251, 167, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #eeff66;
+    transform: scale(1.05);
+    transition: 0.2s ease;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    color: #eeff66;
+}
+
+.hero {
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+
+
+    color: #fff;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    text-shadow: 0 0 15px rgba(227, 251, 167, 0.6);
+}
+
+.hero p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* BOTTONI */
+.btn-warning {
+    background-color: #eeff66;
+    color: black;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.btn-warning:hover {
+    transform: scale(1.1);
+    background-color: #eeff66;
+}
+
+.btnCustom1 {
+    color: #000;
+    background-color: #eeff66;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btnCustom1:hover {
+    background-color: #eeff66;
+    transform: scale(1.03);
+    color: black;
+    font-weight: bold;
+}
+
+
+/* CARD HOME E CARD BACKOFFICE */
+
+#prodotti {
+    scroll-margin-top: 55px;
+}
+
+.product-card {
+    background: #1a1a1a;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(227, 251, 167, 0.15);
+}
+
+.product-card .img-wrapper {
+    height: 230px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+/* PAGINA LOGIN */
+
+.card h3 {
+    color: #eeff66;
+}
+
+.card-login {
+    width: 400px;
+}
+
+.input-login {
+    border: 1px solid #eeff66 !important;
+}
+
+.btn-login {
+    background-color: #eeff66 !important;
+    border: none !important;
+}
+
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #eeff66;
+}
+
+.timetables {
+    position: relative;
+}
+
+.timetables::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 25%;
+    height: 50%;
+    width: 2px;
+    background-color: #eeff66;
+    border-radius: 1px;
+}
+
+footer h5,
+footer p {
+    color: white;
+}
+
+footer ion-icon {
+    color: white;
+    font-size: 30px;
+}
+
+footer ion-icon:hover {
+    transform: scale(1.1);
+}
